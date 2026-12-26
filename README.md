@@ -22,7 +22,7 @@ Bernoulli στην πειραματική διερεύνηση» (Π. Καφετ
 | `profiles.csv` | Αποτέλεσμα της εξαγωγής: `y_mm, z_straight_mm, z_cycloid_mm, z_polynomial_mm`. |
 | `model_times.py` | Αριθμητικός υπολογισμός των θεωρητικών χρόνων (Tε, Tκ, Tπ). |
 | `statistics_analysis.py` | Μέσες τιμές, SEM, διαστήματα εμπιστοσύνης 95%, έλεγχος προσήμου, συσχέτιση. |
-| `brachistochrone v1.jpg`, `brachistochrone v2.jpg`, `brachstochrone v1.mp4`, `brachstochrone v2.mp4` | Φωτογραφίες και βίντεο της αρχικής και τελικής διάταξης. |
+| `brachistochrone v1.jpg`, `brachistochrone v2.jpg`, `brachistochrone v1.mp4`, `brachistochrone v2.mp4` | Φωτογραφίες και βίντεο της αρχικής και τελικής διάταξης. |
 
 ## Εκτέλεση
 
